@@ -5,7 +5,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description"
-    content="Portfolio of Giovanni Dipace - View my projects and contact me.">
+    content="Portfolio di Giovanni Dipace, laureato in Ingegneria Informatica all'Università di Pisa.">
   <meta name="author" content="Giovanni Dipace">
   <title>Giovanni Dipace | Portfolio</title>
   <link rel="stylesheet" href="css/styles.css" />
@@ -20,8 +20,8 @@
     <div class="logo">Giovanni Dipace</div>
     <div class="hamburger" id="hamburger">☰</div>
     <ul class="nav-links" id="navLinks">
-      <li><a href="#progetti">📁 Progetti</a></li>
       <li><a href="#competenze">🧠 Competenze</a></li>
+      <li><a href="#progetti">📁 Progetti</a></li>
       <li><a href="#contatti">📬 Contatti</a></li>
       <li><a href="index_en.html" title="English">🌐 EN</a></li>
       <li><button id="toggle-theme" aria-label="Toggle dark mode">🌙</button></li>
@@ -31,17 +31,46 @@
   <!-- Header -->
   <header>
     <h1>Giovanni Dipace</h1>
-    <p>Studente di Ingegneria Informatica all'Università di Pisa</p>
+    <p>Laureato in Ingegneria Informatica all'Università di Pisa</p>
     <p>
-    Studente di Ingegneria Informatica all’Università di Pisa, appassionato di AI, cybersecurity e sviluppo software.<br>
-    Ho esperienza come freelance nel testing e review di prodotti tecnologici per AUKEY e come content manager per siti web,
-     occupandomi di gestione e marketing digitale.
+      Mi interessano la programmazione parallela, il calcolo su GPU e lo sviluppo software.
+      Nella mia tesi ho confrontato implementazioni CPU e CUDA di algoritmi di riduzione,
+      moltiplicazione di matrici e convoluzione 2D.
+    </p>
+    <p>
+      Ho inoltre lavorato come freelance nel testing e nella review di prodotti tecnologici per AUKEY
+      e come content manager, occupandomi di gestione di siti web e marketing digitale.
     </p>
   </header>
+
+  <!-- Skills -->
+  <section id="competenze">
+    <h2>Competenze</h2>
+    <ul>
+      <li><strong>Linguaggi:</strong> C/C++, CUDA, Java, Python, JavaScript, SQL</li>
+      <li><strong>GPU computing:</strong> CUDA Tile, programmazione parallela, profiling NVIDIA</li>
+      <li><strong>Strumenti:</strong> Git, JavaFX, MySQL, SQLite, socket TCP/IP, multithreading</li>
+    </ul>
+  </section>
 
   <!-- Projects -->
   <section id="progetti">
     <h2>Progetti</h2>
+
+    <div class="progetto">
+      <h3>Esperimenti di Programmazione GPU con CUDA</h3>
+      <p><strong>Tecnologie:</strong> C++, CUDA, CUDA Tile</p>
+      <p>Studio e confronto di implementazioni CPU e GPU per convoluzione 2D, riduzione parallela e SGEMM.
+        Ho sviluppato e analizzato kernel CUDA, incluse soluzioni basate su CUDA Tile, valutandone prestazioni e tempi
+        di esecuzione tramite strumenti di profiling NVIDIA.</p>
+      <a href="https://github.com/giovannidipacework/Tesi-pubblicazione" target="_blank" rel="noopener noreferrer">Vedi su GitHub</a>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/giovannidipacework/Tesi-pubblicazione/blob/main/documenti/tesi_Dipace.pdf" target="_blank" rel="noopener noreferrer">Leggi la tesi</a>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/giovannidipacework/Tesi-pubblicazione/blob/main/documenti/slide_presentazione_Dipace.pdf" target="_blank" rel="noopener noreferrer">Presentazione</a>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/giovannidipacework/Tesi-pubblicazione/blob/main/documenti/slide_discussione_Dipace.pdf" target="_blank" rel="noopener noreferrer">Slide della discussione</a>
+    </div>
 
     <div class="progetto">
       <h3>Amazon Price Tracker (JavaFX App)</h3>
@@ -82,28 +111,6 @@
         periodicamente scraping delle pagine e aggiorna un database con la cronologia dei prezzi.</p>
     </div>
 
-    <div class="progetto">
-      <h3>Steam TUI Rich</h3>
-      <p><strong>Tecnologie:</strong> Python, Rich, Pillow, Steam API</p>
-      <p>Interfaccia TUI avanzata per la gestione della libreria Steam da terminale, con supporto a temi personalizzabili,
-         ricerca istantanea, ordinamento, visualizzazione dettagliata dei giochi e icone ASCII art generate dinamicamente. 
-         Consente l’avvio diretto dei giochi, la consultazione delle informazioni e la personalizzazione completa dell’aspetto tramite file JSON.</p>
-      <a href="https://github.com/giovannidipacework/steam_tui" target="_blank">Vedi su GitHub</a>
-    </div>
-
-  </section>
-
-  <!-- Skills -->
-  <section id="competenze">
-    <h2>Competenze Tecniche</h2>
-    <ul>
-      <li><strong>Linguaggi di programmazione:</strong> C, C++, Java, Python, JavaScript, HTML/CSS, SQL, Assembler, C#
-      </li>
-      <li><strong>Database:</strong> MySQL, SQLite</li>
-      <li><strong>Framework e librerie:</strong> JavaFX, PHP, Git, Visual Studio Code</li>
-      <li><strong>Altro:</strong> Telegram Bot, scraping web, socket TCP/IP, configurazione PC, assistenza tecnica</li>
-      <li><strong>Sistemi operativi:</strong> Windows, Linux (Ubuntu)</li>
-    </ul>
   </section>
 
   <!-- Contact -->
@@ -116,7 +123,7 @@
 
   <!-- Footer -->
   <footer>
-    <p>&copy; 2025 Giovanni Dipace</p>
+    <p>&copy; 2026 Giovanni Dipace</p>
   </footer>
 
   <script src="js/script.js" defer></script>
